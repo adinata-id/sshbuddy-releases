@@ -1,0 +1,45 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: sshbuddy version
+      description: From Windows Settings → Apps → Installed apps → sshbuddy, or run `(Get-Item "$env:LOCALAPPDATA\Programs\sshbuddy\sshbuddy.exe").VersionInfo.ProductVersion` in PowerShell
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: Windows version and build, and architecture
+      placeholder: Windows 11 24H2 (26100), x64
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: How you installed it
+      options: [Windows installer (.exe)]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: The steps, as exactly as you can
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and what happened
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: The end of %LOCALAPPDATA%\sshbuddy\state\sshbuddy.log. It holds no passwords or keys; check it anyway before you post.
+      render: text
