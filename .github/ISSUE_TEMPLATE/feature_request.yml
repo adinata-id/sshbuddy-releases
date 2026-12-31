@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest a new feature or improvement
+labels: [feature-request, needs-triage]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature or improvement and the problem it solves for you.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Optional. Any examples, screenshots, or workarounds you currently use.

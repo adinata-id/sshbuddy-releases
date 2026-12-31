@@ -1,45 +1,23 @@
 name: Bug report
-description: Something does not work as it should
-labels: [bug]
+description: Report a bug or unexpected behavior
+labels: [bug, needs-triage]
 body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Briefly describe the bug, how to reproduce it, and what you expected.
+    validations:
+      required: true
   - type: input
     id: version
     attributes:
-      label: sshbuddy version
-      description: From Windows Settings → Apps → Installed apps → sshbuddy, or run `(Get-Item "$env:LOCALAPPDATA\Programs\sshbuddy\sshbuddy.exe").VersionInfo.ProductVersion` in PowerShell
-    validations:
-      required: true
-  - type: input
-    id: system
-    attributes:
-      label: System
-      description: Windows version and build, and architecture
-      placeholder: Windows 11 24H2 (26100), x64
-    validations:
-      required: true
-  - type: dropdown
-    id: format
-    attributes:
-      label: How you installed it
-      options: [Windows installer (.exe)]
-    validations:
-      required: true
-  - type: textarea
-    id: steps
-    attributes:
-      label: What you did
-      description: The steps, as exactly as you can
-    validations:
-      required: true
-  - type: textarea
-    id: expected
-    attributes:
-      label: What you expected, and what happened
-    validations:
-      required: true
+      label: sshbuddy version & OS
+      description: Optional, but helps us reproduce faster.
+      placeholder: e.g. v0.1.0 on Windows 11
   - type: textarea
     id: log
     attributes:
-      label: Log
-      description: The end of %LOCALAPPDATA%\sshbuddy\state\sshbuddy.log. It holds no passwords or keys; check it anyway before you post.
+      label: Logs or screenshots
+      description: Optional. Paste logs from %LOCALAPPDATA%\sshbuddy\state\sshbuddy.log or drag-and-drop screenshots. Never share passwords, keys, or your Vault.
       render: text

@@ -5,9 +5,9 @@
   <img alt="sshbuddy" src="images/sshbuddy-horizontal.svg" width="320">
 </picture>
 
-sshbuddy is a desktop SSH client for Windows. This repository holds its release downloads and
-the place to report problems. It has no source code: sshbuddy is free to use and is
-distributed without its source.
+sshbuddy is a desktop SSH client for Windows. This repository holds its release downloads,
+bug reports, and feature requests. It has no source code: sshbuddy is free to use and is
+distributed without its source, so pull requests are not accepted.
 
 ## Requirements
 
@@ -63,8 +63,8 @@ ssh-keygen -Y verify -f allowed_signers -I sshbuddy-release -n sshbuddy-release 
 sha256sum --check --ignore-missing SHA256SUMS
 ```
 
-## Report a problem
+## Bugs & feature requests
 
-Open an issue and choose **Bug report**. Say what you did, what you expected, what happened,
-and your system. Do not paste passwords, keys, or the contents of your Vault: the log at
-`%LOCALAPPDATA%\sshbuddy\state\sshbuddy.log` never holds a secret, so it is safe to attach.
+- **Bug report:** Open an issue and choose **Bug report**. Briefly describe what happened and how to reproduce it. Do not paste passwords, keys, or the contents of your Vault — the log at `%LOCALAPPDATA%\sshbuddy\state\sshbuddy.log` never holds a secret, so it is safe to attach.
+- **Feature request:** Open an issue and choose **Feature request** to suggest a new feature or improvement.
+- **Security issue:** Do not open a public issue; see [SECURITY.md](SECURITY.md).
