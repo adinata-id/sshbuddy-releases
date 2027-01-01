@@ -14,10 +14,10 @@ body:
     attributes:
       label: sshbuddy version & OS
       description: Optional, but helps us reproduce faster.
-      placeholder: e.g. v0.1.0 on Windows 11
+      placeholder: e.g. v0.1.0 on Windows 11 / macOS 15 / Ubuntu 24.04
   - type: textarea
     id: log
     attributes:
       label: Logs or screenshots
-      description: Optional. Paste logs from %LOCALAPPDATA%\sshbuddy\state\sshbuddy.log or drag-and-drop screenshots. Never share passwords, keys, or your Vault.
+      description: Optional. Paste logs (%LOCALAPPDATA%\sshbuddy\state\sshbuddy.log on Windows, ~/Library/Logs/sshbuddy/sshbuddy.log on macOS, or ~/.local/state/sshbuddy/sshbuddy.log on Linux) or drag-and-drop screenshots. Never share passwords, keys, or your Vault.
       render: text
